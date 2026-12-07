@@ -3,106 +3,66 @@ package sn.isi.biblio.model;
 public class Book {
     private int id;
     private String isbn;
-    private  String title;
-    private  int publication_year;
+    private String title;
+    private int publicationYear;
     private String publisher;
-    private int page_count;
-    private  int total_copies;
-    private int available_copies;
-    private  int category_id;
-    private int author_id;
+    private int pageCount;
+    private int totalCopies;
+    private int availableCopies;
+    private Category category;
+    private Author author;
 
-    public Book(String isbn, String title, int publication_year, String publisher,
-               int page_count, int total_copies, int available_copies,
-               int category_id, int author_id) {
+    public Book() {}
+
+    public Book(String isbn, String title, int publicationYear, String publisher, int pageCount, int totalCopies, int availableCopies, Category category, Author author) {
         this.isbn = isbn;
         this.title = title;
-        this.publication_year = publication_year;
+        this.publicationYear = publicationYear;
         this.publisher = publisher;
-        this.page_count = page_count;
-        this.total_copies = total_copies;
-        this.available_copies = available_copies;
-        this.category_id = category_id;
-        this.author_id = author_id;
+        this.pageCount = pageCount;
+        this.totalCopies = totalCopies;
+        this.availableCopies = availableCopies;
+        this.category = category;
+        this.author = author;
     }
 
-    public int getId() {
-        return id;
-    }
-
-    public void setId(int id) {
+    public Book(int id, String isbn, String title, int publicationYear, String publisher, int pageCount, int totalCopies, int availableCopies, Category category, Author author) {
+        this(isbn, title, publicationYear, publisher, pageCount, totalCopies, availableCopies, category, author);
         this.id = id;
     }
 
-    public String getIsbn() {
-        return isbn;
-    }
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
 
-    public void setIsbn(String isbn) {
-        this.isbn = isbn;
-    }
+    public String getIsbn() { return isbn; }
+    public void setIsbn(String isbn) { this.isbn = isbn; }
 
-    public String getTitle() {
-        return title;
-    }
+    public String getTitle() { return title; }
+    public void setTitle(String title) { this.title = title; }
 
-    public void setTitle(String title) {
-        this.title = title;
-    }
+    public int getPublicationYear() { return publicationYear; }
+    public void setPublicationYear(int publicationYear) { this.publicationYear = publicationYear; }
 
-    public int getPublication_year() {
-        return publication_year;
-    }
+    public String getPublisher() { return publisher; }
+    public void setPublisher(String publisher) { this.publisher = publisher; }
 
-    public void setPublication_year(int publication_year) {
-        this.publication_year = publication_year;
-    }
+    public int getPageCount() { return pageCount; }
+    public void setPageCount(int pageCount) { this.pageCount = pageCount; }
 
-    public String getPublisher() {
-        return publisher;
-    }
+    public int getTotalCopies() { return totalCopies; }
+    public void setTotalCopies(int totalCopies) { this.totalCopies = totalCopies; }
 
-    public void setPublisher(String publisher) {
-        this.publisher = publisher;
-    }
+    public int getAvailableCopies() { return availableCopies; }
+    public void setAvailableCopies(int availableCopies) { this.availableCopies = availableCopies; }
 
-    public int getPage_count() {
-        return page_count;
-    }
+    public Category getCategory() { return category; }
+    public void setCategory(Category category) { this.category = category; }
 
-    public void setPage_count(int page_count) {
-        this.page_count = page_count;
-    }
+    public Author getAuthor() { return author; }
+    public void setAuthor(Author author) { this.author = author; }
 
-    public int getTotal_copies() {
-        return total_copies;
-    }
-
-    public void setTotal_copies(int total_copies) {
-        this.total_copies = total_copies;
-    }
-
-    public int getAvailable_copies() {
-        return available_copies;
-    }
-
-    public void setAvailable_copies(int available_copies) {
-        this.available_copies = available_copies;
-    }
-
-    public int getCategory_id() {
-        return category_id;
-    }
-
-    public void setCategory_id(int category_id) {
-        this.category_id = category_id;
-    }
-
-    public int getAuthor_id() {
-        return author_id;
-    }
-
-    public void setAuthor_id(int author_id) {
-        this.author_id = author_id;
+    @Override
+    public String toString() {
+        return id + " - " + title + " [" + isbn + "] " + availableCopies + "/" + totalCopies + " dispo";
     }
 }

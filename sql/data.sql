@@ -76,7 +76,7 @@ INSERT INTO student (student_number, last_name, first_name, email, program, leve
 -- 10 emprunts rendus, 3 emprunts en retard (échéance en novembre 2026), 7 emprunts en cours (échéance en décembre 2026)
 INSERT INTO loan (student_id, book_id, loan_date, due_date, return_date, penalty) VALUES
  ( 1,  3, '2026-09-01', '2026-09-15', '2026-09-12',   0),
- ( 2, 22, '2026-09-03', '2026-09-17', '2026-09-20', 300),
+ ( 2, 22, '2026-09-03', '2026-09-17', '2022-09-20', 300),
  ( 3,  1, '2026-09-10', '2026-09-24', '2026-09-23',   0),
  ( 4, 18, '2026-09-15', '2026-09-29', '2026-09-28',   0),
  ( 5, 26, '2026-10-01', '2026-10-15', '2026-10-14',   0),
