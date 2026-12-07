@@ -5,6 +5,7 @@ import sn.isi.biblio.ui.BookUI;
 import sn.isi.biblio.ui.CategoryUI;
 import sn.isi.biblio.ui.LoanUI;
 import sn.isi.biblio.ui.StudentUI;
+import sn.isi.biblio.ui.StatsUI;
 import java.util.Scanner;
 
 public class Main {
@@ -32,6 +33,7 @@ public class Main {
                 case 3 -> new BookUI().menu();
                 case 4 -> new StudentUI().menu();
                 case 5 -> new LoanUI().menu();
+                case 6 -> new StatsUI().showStatistics();
                 case 0 -> System.out.println("Au revoir !");
                 default -> System.out.println("Choix invalide !");
             }
